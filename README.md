@@ -2,7 +2,6 @@
 
 - Repositori: `https://github.com/ahlunnasyeh77/os-proyek`
 - Berkas proyek: `Dockerfile`, `sibuk.py`, `ukur.py`, `disk.py`, `spesifikasi.txt`, `hasil.csv`
-- Catatan volume: Container `so-ollama` boleh dihapus setelah selesai, tetapi **volume `so-ollama` jangan dihapus** (dipakai untuk Tugas 14 dan Tugas Akhir).
 
 ## Ringkasan hasil.csv
 | Label | muat_detik | token_per_detik | pgfault | pgmajfault | context_switch | memori_mb |
