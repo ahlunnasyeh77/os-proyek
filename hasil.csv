@@ -1,0 +1,4 @@
+label,muat_detik,token_per_detik,pgfault,pgmajfault,context_switch,memori_mb
+dasar,0.0042,28.85,1,0,1,659.6
+muat-hangat,2.6759,29.16,1,0,1,524.7
+muat-dingin,3.4512,30.13,286,0,6,170.1

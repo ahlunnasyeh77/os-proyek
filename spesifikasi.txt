@@ -1,0 +1,15 @@
+=== CPU (lscpu) ===
+Architecture:                            x86_64
+CPU(s):                                  8
+Model name:                              AMD Ryzen 3 5300U with Radeon Graphics
+Thread(s) per core:                      2
+NUMA node0 CPU(s):                       0-7
+=== nproc ===
+8
+=== RAM (free -h) ===
+               total        used        free      shared  buff/cache   available
+Mem:           4.7Gi       575Mi       2.8Gi       3.5Mi       1.5Gi       4.2Gi
+Swap:          2.0Gi          0B       2.0Gi
+=== Docker Version ===
+Docker version 29.10.2, build 57d3ebd
+29.10.2
