@@ -1,6 +1,6 @@
 # Proyek Sistem Operasi — ~/os-proyek
 
-- Repositori: `https://github.com/ahlunnasyeh77/NAMA-REPO`
+- Repositori: `https://github.com/ahlunnasyeh77/os-proyek`
 - Berkas proyek: `Dockerfile`, `sibuk.py`, `ukur.py`, `disk.py`, `spesifikasi.txt`, `hasil.csv`
 - Catatan volume: Container `so-ollama` boleh dihapus setelah selesai, tetapi **volume `so-ollama` jangan dihapus** (dipakai untuk Tugas 14 dan Tugas Akhir).
 
